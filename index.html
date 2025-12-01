@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Erasmus Welcome Picnic – Inscription</title>
+    <title>Erasmus Welcome Picnic – Registration</title>
     <style>
-        /* CSS pour le style moderne et professionnel */
+        /* CSS for the clean and modern look */
         body {
             font-family: 'Arial', sans-serif;
             background-color: #f4f7f6;
@@ -23,15 +23,22 @@
             border-radius: 12px;
             box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
             width: 100%;
-            max-width: 450px;
+            max-width: 500px;
         }
 
         h1 {
             text-align: center;
-            color: #007bff; /* Bleu moderne pour le titre */
+            color: #007bff; /* Modern Blue for the title */
             margin-bottom: 30px;
-            font-size: 1.8em;
+            font-size: 2em;
             border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #28a745;
+            margin-top: 30px;
+            border-bottom: 1px dashed #ccc;
             padding-bottom: 10px;
         }
 
@@ -55,7 +62,8 @@
 
         input[type="text"],
         input[type="email"],
-        input[type="tel"] {
+        input[type="tel"],
+        input[type="number"] {
             padding: 12px;
             border: 1px solid #ccc;
             border-radius: 6px;
@@ -63,16 +71,26 @@
             transition: border-color 0.3s, box-shadow 0.3s;
         }
 
-        input[type="text"]:focus,
-        input[type="email"]:focus,
-        input[type="tel"]:focus {
+        input:focus {
             border-color: #007bff;
             box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
             outline: none;
         }
 
+        .price-tag {
+            background-color: #ffe0b2; /* Light orange background */
+            color: #e65100; /* Dark orange text */
+            padding: 10px;
+            border-radius: 6px;
+            text-align: center;
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-bottom: 10px;
+            border: 1px solid #ffcc80;
+        }
+
         .submit-button {
-            background-color: #28a745; /* Vert pour l'action principale */
+            background-color: #28a745; /* Green for the main action */
             color: white;
             padding: 15px;
             border: none;
@@ -81,7 +99,7 @@
             font-weight: bold;
             cursor: pointer;
             transition: background-color 0.3s ease;
-            margin-top: 10px;
+            margin-top: 20px;
         }
 
         .submit-button:hover {
@@ -92,38 +110,60 @@
 <body>
 
     <div class="form-container">
-        <h1>Erasmus Welcome Picnic – Inscription</h1>
+        <h1>Erasmus Welcome Picnic – Registration</h1>
+        
         <form action="#" method="POST" class="registration-form">
             
             <div class="form-group">
-                <label for="first-name">Prénom</label>
+                <label for="first-name">First Name</label>
                 <input type="text" id="first-name" name="first-name" required>
             </div>
 
             <div class="form-group">
-                <label for="last-name">Nom de famille</label>
+                <label for="last-name">Last Name</label>
                 <input type="text" id="last-name" name="last-name" required>
             </div>
 
             <div class="form-group">
-                <label for="host-university">Université / École d'accueil</label>
+                <label for="host-university">Host University / Host School</label>
                 <input type="text" id="host-university" name="host-university" required>
             </div>
 
             <div class="form-group">
-                <label for="email">Adresse e-mail</label>
+                <label for="email">Email Address</label>
                 <input type="email" id="email" name="email" required>
             </div>
 
             <div class="form-group">
-                <label for="phone">Numéro de téléphone (optionnel)</label>
+                <label for="phone">Phone Number (Optional)</label>
                 <input type="tel" id="phone" name="phone">
             </div>
 
-            <button type="submit" class="submit-button">S'INSCRIRE</button>
+            <h2>Payment Details</h2>
+
+            <div class="price-tag">
+                Registration Fee: **€17.00**
+            </div>
+
+            <div class="form-group">
+                <label for="card-number">Card Number</label>
+                <input type="text" id="card-number" name="card-number" placeholder="XXXX XXXX XXXX XXXX" required>
+            </div>
+
+            <div style="display: flex; gap: 20px;">
+                <div class="form-group" style="flex: 2;">
+                    <label for="expiry-date">Expiry Date</label>
+                    <input type="text" id="expiry-date" name="expiry-date" placeholder="MM/YY" required>
+                </div>
+                <div class="form-group" style="flex: 1;">
+                    <label for="cvv">CVV</label>
+                    <input type="number" id="cvv" name="cvv" placeholder="123" required>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-button">REGISTER AND PAY €17.00</button>
         </form>
     </div>
 
 </body>
-
 </html>
